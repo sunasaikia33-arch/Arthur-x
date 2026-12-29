@@ -1,0 +1,6 @@
+{
+  "name": "Arthur",
+  "description": "Multilingual AI companion with Liquid Glass UI, persistent local memory, voice Live mode, biometric vault, and performance profiles for Oppo F31 Pro+.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
